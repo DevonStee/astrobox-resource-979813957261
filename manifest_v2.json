@@ -121,6 +121,16 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "Modular",
+        "description": "MODULAR — orange modular grid face, CMF remake\nOriginal — material and rhythm make abstract time tangible. Time is always abstract,...\nAt the top is a row of orange vertical bars counting the hours; at the bottom left, dense gray fine lines count the minutes; in the bottom right stands a set of orange dot-matrix digits. In AOD, only a bit of dark-orange dot matrix stays lit. A remake of CMF Modular.\nCurrently supports Xiaomi Smart Band 9 / 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6\nUpdate: added a REDMI Watch 6 version\nDue to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, plus detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好"
+      },
+      "ja": {
+        "name": "モジュール Modular",
+        "description": "MODULAR — オレンジのモジュールグリッド文字盤、CMF リメイク\nオリジナル — 素材とリズムで抽象的な時間を感じられるものに。時間はいつも抽象的で、...\n上にはオレンジの縦棒が一本ずつ並んで時間を数え、左下には細かいグレーの線がびっしりと並んで分を数え、右下にはオレンジのドットマトリクス数字が立っています。常時表示(AOD)になると、暗いオレンジのドットが少しだけ灯ったまま残ります。CMF Modular のリメイクです。\n現在 Xiaomi Smart Band 9 / 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6 に対応しています\n更新：REDMI Watch 6 版を追加しました\nAstroBox の仕様上、ライブフォトをアップロードできません。画面点灯時と AOD のアニメーションや、詳しい使い方の説明は、小紅書（RedNote）の @叫我Brin就好 をご覧ください。"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
